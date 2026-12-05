@@ -37,7 +37,7 @@ Total: **7,931** lines of code across **71** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 8,129 · **Forks**: 147 · **Open issues**: 91 · **Contributors**: 16
+- **Stars**: 8,147 · **Forks**: 148 · **Open issues**: 91 · **Contributors**: 16
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **7,931** lines of code across **71** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 4 | 1 | 0 | 1 | 4 |
-| last60d | 2026-10-05 | 0 | 6 | 1 | 0 | 1 | 6 |
-| 90d | 2026-09-05 | 0 | 9 | 1 | 0 | 2 | 11 |
-| last180d | 2026-06-07 | 1 | 17 | 1 | 1 | 3 | 101 |
-| 360d | 2025-12-09 | 3 | 37 | 1 | 4 | 3 | 249 |
-| last720d | 2024-12-14 | 15 | 72 | 1 | 23 | 3 | 470 |
+| 30d | 2026-11-05 | 0 | 4 | 1 | 0 | 1 | 4 |
+| last60d | 2026-10-06 | 0 | 6 | 1 | 0 | 1 | 6 |
+| 90d | 2026-09-06 | 0 | 9 | 1 | 0 | 2 | 11 |
+| last180d | 2026-06-08 | 1 | 17 | 1 | 1 | 3 | 101 |
+| 360d | 2025-12-10 | 3 | 37 | 1 | 4 | 3 | 249 |
+| last720d | 2024-12-15 | 15 | 72 | 1 | 23 | 3 | 470 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for tailspin lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T01:39:26Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T09:05:03Z._
