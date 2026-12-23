@@ -1,31 +1,5 @@
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: tailspin
-  binnames:
-    - tailspin
-  visiblename: tailspin
-  version: 5.4.2
-  origversion: 5.4.2~dfsg-1
-  status: outdated
-  maintainers:
-    - dr@jones.dk
-  categories:
-    - admin
-- repo: raspbian_stable
-  subrepo: main
-  srcname: tailspin
-  binnames:
-    - tailspin
-  visiblename: tailspin
-  version: 5.4.2
-  origversion: 5.4.2~dfsg-1
-  status: outdated
-  maintainers:
-    - dr@jones.dk
-  categories:
-    - misc
-- repo: raspbian_testing
-  subrepo: main
+- repo: devuan_unstable
+  subrepo: unstable/main
   srcname: tailspin
   binnames:
     - tailspin
@@ -37,19 +11,6 @@
     - dr@jones.dk
   categories:
     - misc
-- repo: ubuntu_25_04
-  subrepo: plucky/universe
-  srcname: tailspin
-  binnames:
-    - tailspin
-  visiblename: tailspin
-  version: 4.0.0
-  origversion: 4.0.0+dfsg-4
-  status: outdated
-  maintainers:
-    - dr@jones.dk
-  categories:
-    - universe/misc
 - repo: alpine_edge
   subrepo: testing
   srcname: tailspin
@@ -89,6 +50,19 @@
     - folliekazetani@protonmail.com
   licenses:
     - MIT
+- repo: ubuntu_26_10
+  subrepo: stonking/universe
+  srcname: tailspin
+  binnames:
+    - tailspin
+  visiblename: tailspin
+  version: 6.1.0
+  origversion: 6.1.0+dfsg-1
+  status: outdated
+  maintainers:
+    - dr@jones.dk
+  categories:
+    - universe/misc
 - repo: alpine_edge
   subrepo: testing
   srcname: tailspin
@@ -268,25 +242,12 @@
     - dr@jones.dk
   categories:
     - misc
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: tailspin
-  binnames:
-    - tailspin
-  visiblename: tailspin
-  version: 7.0.0
-  origversion: 7.0.0+dfsg-1
-  status: newest
-  maintainers:
-    - dr@jones.dk
-  categories:
-    - misc
 - repo: freebsd
   srcname: sysutils/tailspin
   binname: tailspin
   visiblename: sysutils/tailspin
   version: 7.0.0
-  origversion: 7.0.0_3
+  origversion: 7.0.0_4
   status: newest
   summary: Log file highlighter
   maintainers:
@@ -333,19 +294,6 @@
     - dr@jones.dk
   categories:
     - misc
-- repo: ubuntu_25_10
-  subrepo: questing/universe
-  srcname: tailspin
-  binnames:
-    - tailspin
-  visiblename: tailspin
-  version: 5.4.2
-  origversion: 5.4.2~dfsg-1
-  status: outdated
-  maintainers:
-    - dr@jones.dk
-  categories:
-    - universe/misc
 - repo: liguros_stable
   srcname: dev-util/tailspin
   visiblename: dev-util/tailspin
@@ -460,7 +408,7 @@
     - fallback-mnt-nix@repology
   licenses:
     - MIT
-- repo: nix_unstable
+- repo: nix_stable_26_11
   srcname: tailspin
   visiblename: tailspin
   version: 7.0.0
@@ -471,15 +419,15 @@
     - fallback-mnt-nix@repology
   licenses:
     - MIT
-- repo: parabola
-  subrepo: extra
+- repo: nix_unstable
   srcname: tailspin
-  binname: tailspin
   visiblename: tailspin
   version: 7.0.0
-  origversion: 7.0.0-2
+  origversion: null
   status: newest
-  summary: A log file highlighter
+  summary: Log file highlighter
+  maintainers:
+    - fallback-mnt-nix@repology
   licenses:
     - MIT
 - repo: parrot
@@ -544,6 +492,45 @@
     - pkgsrc-users@netbsd.org
   categories:
     - misc
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: tailspin
+  binnames:
+    - tailspin
+  visiblename: tailspin
+  version: 5.4.2
+  origversion: 5.4.2~dfsg-1
+  status: outdated
+  maintainers:
+    - dr@jones.dk
+  categories:
+    - admin
+- repo: raspbian_stable
+  subrepo: main
+  srcname: tailspin
+  binnames:
+    - tailspin
+  visiblename: tailspin
+  version: 5.4.2
+  origversion: 5.4.2~dfsg-1
+  status: outdated
+  maintainers:
+    - dr@jones.dk
+  categories:
+    - misc
+- repo: raspbian_testing
+  subrepo: main
+  srcname: tailspin
+  binnames:
+    - tailspin
+  visiblename: tailspin
+  version: 7.0.0
+  origversion: 7.0.0+dfsg-1
+  status: newest
+  maintainers:
+    - dr@jones.dk
+  categories:
+    - misc
 - repo: scoop
   subrepo: main
   binname: tailspin
@@ -588,6 +575,32 @@
     - dr@jones.dk
   categories:
     - universe/misc
+- repo: ubuntu_25_04
+  subrepo: plucky/universe
+  srcname: tailspin
+  binnames:
+    - tailspin
+  visiblename: tailspin
+  version: 4.0.0
+  origversion: 4.0.0+dfsg-4
+  status: outdated
+  maintainers:
+    - dr@jones.dk
+  categories:
+    - universe/misc
+- repo: ubuntu_25_10
+  subrepo: questing/universe
+  srcname: tailspin
+  binnames:
+    - tailspin
+  visiblename: tailspin
+  version: 5.4.2
+  origversion: 5.4.2~dfsg-1
+  status: outdated
+  maintainers:
+    - dr@jones.dk
+  categories:
+    - universe/misc
 - repo: ubuntu_26_04
   subrepo: resolute/universe
   srcname: tailspin
@@ -596,19 +609,6 @@
   visiblename: tailspin
   version: 5.5.0
   origversion: 5.5.0+dfsg-3
-  status: outdated
-  maintainers:
-    - dr@jones.dk
-  categories:
-    - universe/misc
-- repo: ubuntu_26_10
-  subrepo: stonking/universe
-  srcname: tailspin
-  binnames:
-    - tailspin
-  visiblename: tailspin
-  version: 6.1.0
-  origversion: 6.1.0+dfsg-1
   status: outdated
   maintainers:
     - dr@jones.dk
