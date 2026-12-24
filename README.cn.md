@@ -14,11 +14,11 @@ x install tailspin
 
 ## 代码洞察
 
-合计: **7,931** 行代码（覆盖前 5 种语言、共 **71** 个文件）。
+合计: **8,229** 行代码（覆盖前 5 种语言、共 **72** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 7,453 | 176 | 1,186 | 61 |
+| Rust | 7,751 | 176 | 1,220 | 62 |
 | Toml | 151 | 9 | 26 | 4 |
 | AsciiDoc | 93 | 0 | 31 | 1 |
 | Bash | 79 | 2 | 3 | 1 |
@@ -32,27 +32,27 @@ x install tailspin
 ## 发布
 
 - **最新版本**: `7.0.0` (2026-07-14)
-- **最近提交**: 2026-12-14
+- **最近提交**: 2026-12-24
 - **Release 含资产**: 5 个
 
 ## 流行度
 
-- **Star**: 8,133 · **Fork**: 152 · **开放 issue**: 91 · **贡献者**: 15
+- **Star**: 8,130 · **Fork**: 152 · **开放 issue**: 91 · **贡献者**: 15
 
 ## 累计统计
 
-- **发布数**: 36 · **已合并 PR**: 173 · **开放 PR**: 1 · **已关闭 issue**: 91 · **开放 issue**: 0 · **提交数**: 1244
+- **发布数**: 36 · **已合并 PR**: 173 · **开放 PR**: 0 · **已关闭 issue**: 91 · **开放 issue**: 0 · **提交数**: 1245
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 2 | 1 | 1 | 0 | 2 |
-| last60d | 2026-10-24 | 0 | 5 | 1 | 1 | 0 | 5 |
-| 90d | 2026-09-24 | 0 | 8 | 1 | 2 | 0 | 10 |
-| last180d | 2026-06-26 | 1 | 17 | 1 | 4 | 0 | 75 |
-| 360d | 2025-12-28 | 3 | 36 | 1 | 7 | 0 | 247 |
-| last720d | 2025-01-02 | 15 | 70 | 1 | 26 | 0 | 468 |
+| 30d | 2026-11-24 | 0 | 2 | 0 | 1 | 0 | 3 |
+| last60d | 2026-10-25 | 0 | 5 | 0 | 1 | 0 | 6 |
+| 90d | 2026-09-25 | 0 | 8 | 0 | 1 | 0 | 11 |
+| last180d | 2026-06-27 | 1 | 17 | 0 | 4 | 0 | 76 |
+| 360d | 2025-12-29 | 3 | 35 | 0 | 7 | 0 | 248 |
+| last720d | 2025-01-03 | 15 | 70 | 0 | 26 | 0 | 469 |
 
 ## Release 资产
 
@@ -64,23 +64,6 @@ x install tailspin
 | [tailspin-x86_64-pc-windows-msvc.zip](https://github.com/bensadeh/tailspin/releases/download/7.0.0/tailspin-x86_64-pc-windows-msvc.zip) | 1.2 MiB | `native/win/x64` |
 | [tailspin-x86_64-unknown-linux-musl.tar.gz](https://github.com/bensadeh/tailspin/releases/download/7.0.0/tailspin-x86_64-unknown-linux-musl.tar.gz) | 1.3 MiB | `native/linux/x64/musl` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/tailspin) 上共有 **54** 个发行版报告此项目。**33** 个 ✅ 已是最新上游版本，**20** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `7.0.0` | ✅ latest |
-| Debian 14 | `7.0.0` | ✅ latest |
-| Debian 13 | `5.4.2` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `5.5.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `2.0.0` | ⚠️ outdated |
-| Arch | `7.0.0` | ✅ latest |
-| Homebrew | `7.0.0` | ✅ latest |
-| Nix unstable | `7.0.0` | ✅ latest |
-| Void | `7.0.0` | ✅ latest |
-| Alpine edge | `7.0.0` | ✅ latest |
-
 ## 改进这些数据
 
 tailspin 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `tailspin` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -90,4 +73,4 @@ tailspin 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261223.yml` · 2026-12-23T06:50:59Z._
+_数据快照: `data/card/261224.yml` · 2026-12-24T06:58:04Z._
