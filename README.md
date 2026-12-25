@@ -37,22 +37,22 @@ Total: **8,229** lines of code across **72** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 8,130 · **Forks**: 152 · **Open issues**: 91 · **Contributors**: 15
+- **Stars**: 8,132 · **Forks**: 151 · **Open issues**: 91 · **Contributors**: 15
 
 ## Totals (cumulative)
 
-- **Releases**: 36 · **Merged PRs**: 173 · **Open PRs**: 0 · **Closed issues**: 91 · **Open issues**: 0 · **Commits**: 1245
+- **Releases**: 36 · **Merged PRs**: 173 · **Open PRs**: 0 · **Closed issues**: 91 · **Open issues**: 0 · **Commits**: 1246
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 2 | 0 | 1 | 0 | 3 |
-| last60d | 2026-10-25 | 0 | 5 | 0 | 1 | 0 | 6 |
-| 90d | 2026-09-25 | 0 | 8 | 0 | 1 | 0 | 11 |
-| last180d | 2026-06-27 | 1 | 17 | 0 | 4 | 0 | 76 |
-| 360d | 2025-12-29 | 3 | 35 | 0 | 7 | 0 | 248 |
-| last720d | 2025-01-03 | 15 | 70 | 0 | 26 | 0 | 469 |
+| 30d | 2026-11-25 | 0 | 2 | 0 | 1 | 0 | 4 |
+| last60d | 2026-10-26 | 0 | 5 | 0 | 1 | 0 | 7 |
+| 90d | 2026-09-26 | 0 | 8 | 0 | 1 | 0 | 12 |
+| last180d | 2026-06-28 | 1 | 17 | 0 | 4 | 0 | 77 |
+| 360d | 2025-12-30 | 3 | 35 | 0 | 6 | 0 | 249 |
+| last720d | 2025-01-04 | 15 | 70 | 0 | 26 | 0 | 470 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for tailspin lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:58:04Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:10:58Z._
