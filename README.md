@@ -14,12 +14,12 @@ x install tailspin
 
 ## Code insight
 
-Total: **8,229** lines of code across **72** files in the top 5 languages.
+Total: **8,592** lines of code across **73** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 7,751 | 176 | 1,220 | 62 |
-| Toml | 151 | 9 | 26 | 4 |
+| Rust | 8,103 | 175 | 1,270 | 63 |
+| Toml | 159 | 9 | 28 | 4 |
 | AsciiDoc | 93 | 0 | 31 | 1 |
 | Bash | 79 | 2 | 3 | 1 |
 | Sh | 48 | 13 | 23 | 4 |
@@ -32,7 +32,7 @@ Total: **8,229** lines of code across **72** files in the top 5 languages.
 ## Release
 
 - **Latest**: `7.0.0` (2026-07-14)
-- **Last commit**: 2026-12-24
+- **Last commit**: 2026-12-28
 - **Assets in release**: 5
 
 ## Popularity
@@ -41,18 +41,18 @@ Total: **8,229** lines of code across **72** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 36 · **Merged PRs**: 173 · **Open PRs**: 0 · **Closed issues**: 91 · **Open issues**: 0 · **Commits**: 1246
+- **Releases**: 36 · **Merged PRs**: 173 · **Open PRs**: 0 · **Closed issues**: 91 · **Open issues**: 0 · **Commits**: 1253
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 2 | 0 | 1 | 0 | 4 |
-| last60d | 2026-10-28 | 0 | 5 | 0 | 1 | 0 | 7 |
-| 90d | 2026-09-28 | 0 | 7 | 0 | 1 | 0 | 12 |
-| last180d | 2026-06-30 | 1 | 17 | 0 | 4 | 0 | 77 |
-| 360d | 2026-01-01 | 3 | 35 | 0 | 6 | 0 | 249 |
-| last720d | 2025-01-06 | 15 | 70 | 0 | 26 | 0 | 470 |
+| 30d | 2026-11-28 | 0 | 2 | 0 | 1 | 0 | 10 |
+| last60d | 2026-10-29 | 0 | 5 | 0 | 1 | 0 | 14 |
+| 90d | 2026-09-29 | 0 | 7 | 0 | 1 | 0 | 16 |
+| last180d | 2026-07-01 | 1 | 17 | 0 | 4 | 0 | 57 |
+| 360d | 2026-01-02 | 3 | 35 | 0 | 6 | 0 | 255 |
+| last720d | 2025-01-07 | 15 | 70 | 0 | 26 | 0 | 477 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for tailspin lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:29:46Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:24:21Z._
