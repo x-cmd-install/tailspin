@@ -1,16 +1,14 @@
-- repo: devuan_unstable
-  subrepo: unstable/main
+- repo: nix_stable_24_11
   srcname: tailspin
-  binnames:
-    - tailspin
   visiblename: tailspin
-  version: 7.0.0
-  origversion: 7.0.0+dfsg-1
-  status: newest
+  version: 4.0.0
+  origversion: null
+  status: outdated
+  summary: Log file highlighter
   maintainers:
-    - dr@jones.dk
-  categories:
-    - misc
+    - 7rat13@gmail.com
+  licenses:
+    - MIT
 - repo: alpine_edge
   subrepo: testing
   srcname: tailspin
@@ -50,19 +48,6 @@
     - folliekazetani@protonmail.com
   licenses:
     - MIT
-- repo: ubuntu_26_10
-  subrepo: stonking/universe
-  srcname: tailspin
-  binnames:
-    - tailspin
-  visiblename: tailspin
-  version: 6.1.0
-  origversion: 6.1.0+dfsg-1
-  status: outdated
-  maintainers:
-    - dr@jones.dk
-  categories:
-    - universe/misc
 - repo: alpine_edge
   subrepo: testing
   srcname: tailspin
@@ -94,9 +79,9 @@
   binnames:
     - tailspin
   visiblename: tailspin
-  version: 6.0.0
-  origversion: 6.0.0-alt1
-  status: outdated
+  version: 7.0.0
+  origversion: 7.0.0-alt1
+  status: newest
   summary: A log file highlighter
   maintainers:
     - zerospirit@altlinux.org
@@ -242,6 +227,19 @@
     - dr@jones.dk
   categories:
     - misc
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: tailspin
+  binnames:
+    - tailspin
+  visiblename: tailspin
+  version: 7.0.0
+  origversion: 7.0.0+dfsg-1
+  status: newest
+  maintainers:
+    - dr@jones.dk
+  categories:
+    - misc
 - repo: freebsd
   srcname: sysutils/tailspin
   binname: tailspin
@@ -364,17 +362,6 @@
     - 7rat13@gmail.com
   licenses:
     - MIT
-- repo: nix_stable_24_11
-  srcname: tailspin
-  visiblename: tailspin
-  version: 4.0.0
-  origversion: null
-  status: outdated
-  summary: Log file highlighter
-  maintainers:
-    - 7rat13@gmail.com
-  licenses:
-    - MIT
 - repo: nix_stable_25_05
   srcname: tailspin
   visiblename: tailspin
@@ -431,7 +418,7 @@
   licenses:
     - MIT
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: tailspin
   binnames:
     - tailspin
@@ -444,7 +431,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: tailspin
   binnames:
     - tailspin
@@ -609,6 +596,19 @@
   visiblename: tailspin
   version: 5.5.0
   origversion: 5.5.0+dfsg-3
+  status: outdated
+  maintainers:
+    - dr@jones.dk
+  categories:
+    - universe/misc
+- repo: ubuntu_26_10
+  subrepo: stonking/universe
+  srcname: tailspin
+  binnames:
+    - tailspin
+  visiblename: tailspin
+  version: 6.1.0
+  origversion: 6.1.0+dfsg-1
   status: outdated
   maintainers:
     - dr@jones.dk
