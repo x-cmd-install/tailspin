@@ -37,7 +37,7 @@ Total: **8,713** lines of code across **73** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 8,134 · **Forks**: 151 · **Open issues**: 92 · **Contributors**: 15
+- **Stars**: 8,136 · **Forks**: 151 · **Open issues**: 92 · **Contributors**: 15
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **8,713** lines of code across **73** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 1 | 0 | 1 | 0 | 23 |
-| last60d | 2026-10-31 | 0 | 5 | 0 | 2 | 0 | 27 |
-| 90d | 2026-10-01 | 0 | 7 | 0 | 2 | 0 | 29 |
-| last180d | 2026-07-03 | 1 | 17 | 0 | 5 | 0 | 70 |
-| 360d | 2026-01-04 | 3 | 35 | 0 | 7 | 0 | 268 |
-| last720d | 2025-01-09 | 15 | 70 | 0 | 27 | 0 | 490 |
+| 30d | 2026-12-01 | 0 | 1 | 0 | 1 | 0 | 23 |
+| last60d | 2026-11-01 | 0 | 5 | 0 | 2 | 0 | 27 |
+| 90d | 2026-10-02 | 0 | 7 | 0 | 2 | 0 | 29 |
+| last180d | 2026-07-04 | 1 | 17 | 0 | 5 | 0 | 70 |
+| 360d | 2026-01-05 | 3 | 34 | 0 | 7 | 0 | 268 |
+| last720d | 2025-01-10 | 15 | 70 | 0 | 27 | 0 | 490 |
 
 ## Release assets
 
@@ -66,7 +66,7 @@ Total: **8,713** lines of code across **73** files in the top 5 languages.
 
 ## Distribution status
 
-Reported by **54** distros on [repology.org](https://repology.org/project/tailspin). **33** are ✅ on the latest upstream release, **20** are ⚠️ on an older version.
+Reported by **54** distros on [repology.org](https://repology.org/project/tailspin). **34** are ✅ on the latest upstream release, **19** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -90,4 +90,4 @@ Install metadata for tailspin lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:13:10Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:18:33Z._
